@@ -65,14 +65,18 @@
 
 ## 🔬 Research
 
-### 의류 소재 인식 · 멀티태스크 학습
+### 후반 분기형 멀티태스크 학습을 이용한 경량 의류 소재 다중 라벨 분류
 
-옷 한 장의 이미지에서 **혼방 소재와 의류 카테고리를 함께 이해하는 모델**을 연구했습니다.
+> 📄 **한국정보기술학회 논문지 게재 · 제1저자**  
+> **홍주성**, 박지홍, 김건우 · *Journal of KIIT*, Vol. 24, No. 11, pp. 17–36 · 2026.11.30  
+> [논문 보기 ↗](https://doi.org/10.14801/jkiit.2026.24.11.17)
 
-- **백본 비교** · EfficientNet-B0, ResNet50, MobileNetV2의 소재 다중 라벨 분류 성능 비교
-- **구조 설계** · EfficientNet-B0 기반 후반 분기형 멀티태스크 학습과 소재 분기 ECA 적용
-- **ViT 확장** · ViT-Small의 전체 공유·후반 분기 구조 및 Token-ECA 적용 비교
-- **실험·평가** · ECA·CBAM·CoordAtt·Triplet Attention과 삽입 위치 비교, 분류 성능·파라미터 수·CPU 추론 시간 평가
+옷 한 장의 이미지에서 **혼방 소재와 의류 카테고리를 함께 분류하는 경량 모델**을 연구했습니다.
+
+- **데이터·과제** · AI-Hub 의류 이미지 **194,270장**을 활용한 **8개 소재 다중 라벨 분류·12개 카테고리 분류**
+- **구조 설계** · EfficientNet-B0와 ViT-Small의 전체 공유·후반 분기 구조 비교 및 소재 분기 ECA 적용
+- **실험·검증** · 반복 학습과 통계 검정을 통해 분류 성능을 검증하고 파라미터 수·CPU 추론 지연시간 평가
+- **핵심 성과** · EfficientNet-B0 후반 분기·ECA 모델의 소재 **Macro-F1 0.5885**, 카테고리 정확도 **약 91%** 달성. ViT-Small 후반 분기 모델 대비 **파라미터 69.5% 감소·CPU 추론 지연시간 약 80% 단축**
 
 `Computer Vision` `Multi-label Classification` `Multi-task Learning` `Channel Attention`
 
